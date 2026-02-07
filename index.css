@@ -1,0 +1,42 @@
+#clockContainer{
+    position: relative;
+    margin: auto;
+    height: 40vw;
+    width: 40vw;
+    background: url(clock.png) no-repeat;
+    background-size: 100%;
+}
+
+#hour , #minute , #second{
+    position: absolute;
+    background-color: black;
+    border-radius: 10px;
+}
+#hour{
+    width: 1.8%;
+    height: 25%;
+    top: 25%;
+    left: 48.9%;
+    opacity: 0.8;
+    transform-origin: bottom;
+    /* display: none; */
+    
+}
+#minute{
+    width: 1.6%;
+    height: 30%;
+    top: 20%;
+    left: 49%;
+    opacity: 0.6;
+    transform-origin: bottom;
+    /* display: none; */
+}
+#second{
+    /* background-color: red; */
+    width: 1%;
+    height: 40%;
+    top: 10%;
+    left: 49.31%;
+    opacity: 0.4;
+    transform-origin: bottom;
+}
